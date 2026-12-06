@@ -4,7 +4,7 @@ This project contains an implementation of a Linear Regression model from scratc
 
 ## Usage
 
-To use the Linear Regression model, simply import the `LinearRegression` class from the `Linear_regression.py` file in your Python code, create an instance of the class, and call the `fit` method on your training data to train the model. Once the model is trained, you can use the `predict` method to make predictions on new data.
+To use the Linear Regression model, simply import the `LinearRegression` class from the `LinearRegression.py` file in your Python code, create an instance of the class, and call the `fit` method on your training data to train the model. Once the model is trained, you can use the `predict` method to make predictions on new data.
 
 ## Example
 
